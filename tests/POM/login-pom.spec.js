@@ -13,3 +13,8 @@ await expect(page).toHaveURL(/inventory.html/);
     await expect(page.locator('.title')).toHaveText('Products');
 
 });
+test('Verify login page title', async ({ page }) => {
+    await page.goto('https://www.saucedemo.com/');
+
+    await expect(page).toHaveTitle('Swag Labs');
+});
